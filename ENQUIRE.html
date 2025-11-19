@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport"content="width=device-width,initial-scale=1">
+  <title>Enquiry — Spartans Kennel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- header -->
+  <main class="container">
+    <h1>Reserve / Enquiry</h1>
+    <form id="enquiry-form">
+      <label>Full name<input name="name" type="text" required></label><br>
+      <label>Phone / WhatsApp<input name="phone" type="tel" required placeholder="+27 ..."></label><br>
+      <label>Enquiry type
+        <select name="type">
+          <option value="reserve">Reserve a puppy</option>
+          <option value="visit">Schedule visit</option>
+          <option value="other">Other</option>
+        </select>
+      </label><br>
+      <label>Message<textarea name="message" rows="5" placeholder="Tell us about your home & experience"></textarea></label><br>
+      <button type="submit" class="btn">Send Enquiry</button>
+    </form>
+  </main>
+  <script src="Main.JS"></script>
+</body>
+</html>

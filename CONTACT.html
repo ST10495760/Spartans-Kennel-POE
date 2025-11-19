@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport"content="width=device-width,initial-scale=1">
+  <title>Contact — Spartans Kennel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Contact</h1>
+    <form id="contact-form" action="mailto:info@spartanskennel.example" method="post" enctype="text/plain">
+      <label>Name<input name="name" type="text" required></label><br>
+      <label>Email<input name="email" type="email"></label><br>
+      <label>Message<textarea name="message" rows="5"></textarea></label><br>
+      <button type="submit" class="btn">Send Email</button>
+    </form>
+    <h2>Find us</h2>
+    <div id="map" style="height:300px"></div>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script>
+    // Initialize map (Leaflet) - coordinates set to Tembisa approx
+    const map = L.map('map').setView([-25.9976, 28.1671], 12);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{
+      maxZoom: 19, attribution:'© OpenStreetMap'
+    }).addTo(map);
+    L.marker([-25.9976, 28.1671]).addTo(map).bindPopup('Spartans Kennel — Tembisa').openPopup();
+  </script>
+</body>
+</html>

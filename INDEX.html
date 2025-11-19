@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Spartans Kennel — Home</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Spartans Kennel — American Bully breeders in Tembisa. Vet checked puppies, pedigrees and responsible placement.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <img src="image/SPT.jpg" alt="Spartans Kennel Logo" class="logo">
+      
+      <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Litters</a>
+        <a href="ENQUIRE.html">Enquiry</a>
+        <a href="CONTACT.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Spartans Kennel</h1>
+      <p>Quality American Bully puppies — health, temperament, and responsible placement.</p>
+      <a class="btn" href="services.html">View Available Litters</a>
+    </section>
+
+    <section class="features">
+      <article>
+        <h3>Healthy Bloodlines</h3>
+        <p>All breeding dogs tested; vet checked puppies and starter packs included.</p>
+      </article>
+      <article>
+        <h3>Training & Support</h3>
+        <p>Early socialisation and owner support for a smooth transition.</p>
+      </article>
+      <article>
+        <h3>Reserve Now</h3>
+        <p>Reserve a puppy via the enquiry page. Waiting list available for future litters.</p>
+      </article>
+    </section>
+
+    <section id="gallery">
+      <h2>Gallery</h2>
+      <div class="thumbs">
+        <img src="image/dog1.jpg" alt="Bullies" class="lightbox">
+        <img src="image/dog2.jpg" alt="Boerboel" class="lightbox">
+        <img src="image/dog3.jpg" alt="Rottweiler" class="lightbox">
+      </div>
+    </section>
+
+    <section id="video">
+      <h2>Training Video</h2>
+      <video controls width="100%">
+        <source src="image/sprtn.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Spartans Kennel — Tembisa, Gauteng</p>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox-overlay" aria-hidden="true">
+    <img src="" alt="">
+    <button id="lb-close">×</button>
+  </div>
+
+  <script src="Main.JS"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
